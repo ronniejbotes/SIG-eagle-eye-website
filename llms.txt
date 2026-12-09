@@ -10,6 +10,7 @@
 - [For employees](https://sigeagleeye.com/for-employees/)
 - [FAQ](https://sigeagleeye.com/faq/)
 - [Blog](https://sigeagleeye.com/blog/)
+- [Voids, refunds and no-sale drawer openings: why till fraud shows up as a pattern](https://sigeagleeye.com/blog/till-fraud-voids-refunds-pattern/): blog post, 9 December 2026
 - [What is video analytics in CCTV, and who decides what a flag means?](https://sigeagleeye.com/blog/what-is-video-analytics-in-cctv/): blog post, 25 November 2026
 - [Get started](https://sigeagleeye.com/contact/)
 
